@@ -1,0 +1,23 @@
+{
+    "comparison_date": "2026-02-08 23:16:52",
+    "models_tested": [
+        "resnet50",
+        "efficientnetv2_s",
+        "convnext_tiny"
+    ],
+    "test_set_size": 7561,
+    "num_classes": 27,
+    "results": {
+        "resnet50": {
+            "accuracy": 94.67001719349292
+        },
+        "efficientnetv2_s": {
+            "accuracy": 98.99484195212274
+        },
+        "convnext_tiny": {
+            "accuracy": 99.80161354318211
+        }
+    },
+    "best_model": "convnext_tiny",
+    "best_accuracy": 99.80161354318211
+}

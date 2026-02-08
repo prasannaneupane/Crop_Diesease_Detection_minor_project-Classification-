@@ -1,0 +1,27 @@
+# Dataset folders (too large for GitHub)
+test/
+train/
+train_split/
+val/
+
+# Model weights (too large)
+models/*/checkpoints/*.pth
+*.pth
+*.pth.tar
+
+# Temporary files
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset file
+dataset_statistics.csv
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db

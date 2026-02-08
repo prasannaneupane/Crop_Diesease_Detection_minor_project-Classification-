@@ -1,0 +1,24 @@
+RESNET50 TRAINING LOG
+Generated: 2026-01-02 20:04:24.412976
+
+TRAINING SUMMARY:
+- Best Epoch: 5
+- Best Validation Accuracy: 95.05%
+- Test Accuracy: 94.67%
+- Overfitting detected at epoch 6
+
+PER-EPOCH RESULTS:
+Epoch 1: Train=67.91%, Val=88.64%
+Epoch 2: Train=84.87%, Val=91.23%
+Epoch 3: Train=88.05%, Val=93.01%
+Epoch 4: Train=89.48%, Val=94.35%
+Epoch 5: Train=90.87%, Val=95.05% (BEST)
+Epoch 6: Train=91.58%, Val=93.69%
+
+PER-CROP ACCURACY:
+Apple: 97.35%
+Corn: 96.09%
+Grape: 97.24%
+Pepper: 98.98%
+Potato: 99.53%
+Tomato: 89.53%

@@ -1,0 +1,7 @@
+[2026-01-02 20:31:23] Epoch 1: Train Loss: 0.3987, Train Acc: 87.88%, Val Loss: 0.1324, Val Acc: 95.64%
+[2026-01-02 20:39:07] Epoch 2: Train Loss: 0.2101, Train Acc: 93.26%, Val Loss: 0.0876, Val Acc: 97.33%
+[2026-01-02 20:46:53] Epoch 3: Train Loss: 0.1785, Train Acc: 94.17%, Val Loss: 0.0770, Val Acc: 97.29%
+[2026-01-02 20:54:40] Epoch 4: Train Loss: 0.1603, Train Acc: 94.86%, Val Loss: 0.0664, Val Acc: 97.66%
+[2026-01-02 21:02:20] Epoch 5: Train Loss: 0.1419, Train Acc: 95.42%, Val Loss: 0.0784, Val Acc: 97.26%
+[2026-01-02 21:10:06] Epoch 6: Train Loss: 0.1379, Train Acc: 95.39%, Val Loss: 0.0306, Val Acc: 99.02%
+[2026-01-02 21:18:23] Epoch 7: Train Loss: 0.1301, Train Acc: 95.78%, Val Loss: 0.0514, Val Acc: 98.21%

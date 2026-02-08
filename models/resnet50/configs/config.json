@@ -1,0 +1,8 @@
+{
+    "model": "resnet50",
+    "pretrained": true,
+    "num_classes": 27,
+    "best_epoch": 5,
+    "best_val_accuracy": 95.05,
+    "test_accuracy": 94.67
+}

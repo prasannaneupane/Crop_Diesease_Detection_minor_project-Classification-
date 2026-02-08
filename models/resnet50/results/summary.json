@@ -1,0 +1,156 @@
+{
+    "model": "resnet50",
+    "test_accuracy": 94.67001719349292,
+    "validation_accuracy": 95.0451647183847,
+    "training_accuracy": 90.86954049135578,
+    "best_epoch": 5,
+    "num_classes": 27,
+    "test_samples": 7561,
+    "parameters": 23563355,
+    "class_names": [
+        "Apple___Apple_scab",
+        "Apple___Black_rot",
+        "Apple___Cedar_apple_rust",
+        "Apple___healthy",
+        "Corn___Cercospora_leaf_spot",
+        "Corn___Common_rust",
+        "Corn___Northern_Leaf_Blight",
+        "Corn___healthy",
+        "Grape___Black_rot",
+        "Grape___Esca",
+        "Grape___Leaf_blight",
+        "Grape___healthy",
+        "Pepper___Bacterial_spot",
+        "Pepper___healthy",
+        "Potato___Early_blight",
+        "Potato___Late_blight",
+        "Potato___healthy",
+        "Tomato___Bacterial_spot",
+        "Tomato___Early_blight",
+        "Tomato___Late_blight",
+        "Tomato___Leaf_Mold",
+        "Tomato___Septoria_leaf_spot",
+        "Tomato___Spider_mites",
+        "Tomato___Target_Spot",
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "Tomato___Tomato_mosaic_virus",
+        "Tomato___healthy"
+    ],
+    "per_crop_performance": {
+        "Apple": {
+            "accuracy": 97.3458904109589,
+            "samples": 1168,
+            "classes": 4
+        },
+        "Corn": {
+            "accuracy": 96.094459582198,
+            "samples": 1101,
+            "classes": 4
+        },
+        "Grape": {
+            "accuracy": 97.23756906077348,
+            "samples": 1086,
+            "classes": 4
+        },
+        "Pepper": {
+            "accuracy": 98.9778534923339,
+            "samples": 587,
+            "classes": 2
+        },
+        "Potato": {
+            "accuracy": 99.53434225844005,
+            "samples": 859,
+            "classes": 3
+        },
+        "Tomato": {
+            "accuracy": 89.52898550724638,
+            "samples": 2760,
+            "classes": 10
+        }
+    },
+    "hardest_classes": [
+        {
+            "class": "Tomato___Target_Spot",
+            "f1_score": 0.7992125984251968
+        },
+        {
+            "class": "Tomato___healthy",
+            "f1_score": 0.8258992805755396
+        },
+        {
+            "class": "Tomato___Spider_mites",
+            "f1_score": 0.8416666666666667
+        },
+        {
+            "class": "Tomato___Late_blight",
+            "f1_score": 0.8998109640831757
+        },
+        {
+            "class": "Tomato___Septoria_leaf_spot",
+            "f1_score": 0.904564315352697
+        },
+        {
+            "class": "Tomato___Early_blight",
+            "f1_score": 0.9051878354203935
+        },
+        {
+            "class": "Corn___Cercospora_leaf_spot",
+            "f1_score": 0.9090909090909091
+        },
+        {
+            "class": "Corn___Northern_Leaf_Blight",
+            "f1_score": 0.9370860927152319
+        },
+        {
+            "class": "Potato___Late_blight",
+            "f1_score": 0.9494290375203915
+        },
+        {
+            "class": "Tomato___Bacterial_spot",
+            "f1_score": 0.950191570881226
+        }
+    ],
+    "easiest_classes": [
+        {
+            "class": "Grape___healthy",
+            "f1_score": 1.0
+        },
+        {
+            "class": "Corn___healthy",
+            "f1_score": 1.0
+        },
+        {
+            "class": "Potato___healthy",
+            "f1_score": 0.9908925318761385
+        },
+        {
+            "class": "Corn___Common_rust",
+            "f1_score": 0.9861591695501729
+        },
+        {
+            "class": "Tomato___Tomato_mosaic_virus",
+            "f1_score": 0.985239852398524
+        },
+        {
+            "class": "Apple___Apple_scab",
+            "f1_score": 0.984974958263773
+        },
+        {
+            "class": "Pepper___Bacterial_spot",
+            "f1_score": 0.9810671256454389
+        },
+        {
+            "class": "Apple___healthy",
+            "f1_score": 0.9805194805194806
+        },
+        {
+            "class": "Tomato___Leaf_Mold",
+            "f1_score": 0.9784946236559139
+        },
+        {
+            "class": "Grape___Leaf_blight",
+            "f1_score": 0.9783037475345168
+        }
+    ],
+    "timestamp": "2026-02-08T22:29:25.909393"
+}

@@ -1,0 +1,77 @@
+{
+    "training_data": {
+        "epochs": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "train_accuracy": [
+            67.91,
+            84.87,
+            88.05,
+            89.48,
+            90.87,
+            91.58
+        ],
+        "validation_accuracy": [
+            88.64,
+            91.23,
+            93.01,
+            94.35,
+            95.05,
+            93.69
+        ],
+        "train_loss": [
+            1.03,
+            0.4744,
+            0.3694,
+            0.3185,
+            0.2793,
+            0.2565
+        ],
+        "validation_loss": [
+            0.3655,
+            0.2778,
+            0.22,
+            0.164,
+            0.1589,
+            0.1808
+        ]
+    },
+    "evaluation_results": {
+        "test_accuracy": 94.67,
+        "per_crop_accuracy": {
+            "Apple": 97.35,
+            "Corn": 96.09,
+            "Grape": 97.24,
+            "Pepper": 98.98,
+            "Potato": 99.53,
+            "Tomato": 89.53
+        },
+        "hardest_classes": [
+            {
+                "class": "Tomato___Target_Spot",
+                "f1_score": 0.799
+            },
+            {
+                "class": "Tomato___healthy",
+                "f1_score": 0.826
+            },
+            {
+                "class": "Tomato___Spider_mites",
+                "f1_score": 0.842
+            },
+            {
+                "class": "Tomato___Late_blight",
+                "f1_score": 0.9
+            },
+            {
+                "class": "Tomato___Septoria_leaf_spot",
+                "f1_score": 0.905
+            }
+        ]
+    }
+}

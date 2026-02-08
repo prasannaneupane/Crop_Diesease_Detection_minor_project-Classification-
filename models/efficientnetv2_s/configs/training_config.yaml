@@ -1,0 +1,24 @@
+data:
+  augmentations:
+  - RandomResizedCrop(224)
+  - RandomHorizontalFlip(p=0.5)
+  - RandomRotation(15)
+  - ColorJitter(brightness=0.2, contrast=0.2)
+  normalization: ImageNet stats
+model:
+  input_size: 224
+  library: timm
+  name: efficientnetv2_s
+  pretrained: true
+training:
+  batch_size: 32
+  early_stopping: true
+  early_stopping_patience: 3
+  learning_rate: 0.001
+  max_epochs: 15
+  optimizer: Adam
+  scheduler: ReduceLROnPlateau
+  scheduler_params:
+    factor: 0.5
+    min_lr: 1.0e-06
+    patience: 2
